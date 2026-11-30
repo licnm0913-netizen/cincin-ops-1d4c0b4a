@@ -8,13 +8,13 @@
     "city": "济南",
     "brand_miniapp": "请在弄堂"
   },
-  "updated_at": "2026-11-30T14:28:00+09:00",
-  "updated_label": "2026-11-30（周一）东京 14:28（济南 13:28）",
+  "updated_at": "2026-11-30T19:29:00+09:00",
+  "updated_label": "2026-11-30（周一）东京 19:29（济南 18:29）",
   "status": "今日迄今，非全天锁定",
-  "header_note": "一句观察（今日，口径 v2）：截至东京 14:28（济南 13:28），双店实际消费 ¥328.00（7 笔），其中 CBD ¥90.00（3 笔）、在公园 ¥238.00（4 笔）。现付 ¥320.80、余额付 ¥0。今日无充值，不计入营业额。实收现金 ¥320.80。",
+  "header_note": "一句观察（今日，口径 v2）：截至东京 19:29（济南 18:29），双店实际消费 ¥954.00（19 笔），其中 CBD ¥349.00（8 笔）、在公园 ¥605.00（11 笔）。现付 ¥749.40、余额付 ¥164.50；另有充值 2 笔本金 ¥400（赠 ¥60）单列，不计入营业额。今日实收现金 ¥1,149.40。",
   "sources": {
     "miniprogram": {
-      "as_of": "2026-11-30 14:28",
+      "as_of": "2026-11-30 19:29",
       "tz": "Asia/Tokyo",
       "label": "小程序后台·营业汇总 / 商品汇总表 / 首页（品牌「请在弄堂」）"
     },
@@ -34,7 +34,7 @@
       "label": "大拙口头确认（2026-11-17）"
     },
     "stored_value": {
-      "as_of": "2026-11-30 14:28",
+      "as_of": "2026-11-30 19:29",
       "tz": "Asia/Tokyo",
       "label": "小程序后台·数据›储值汇总 + 营业汇总›支付构成"
     }
@@ -42,67 +42,67 @@
   "periods": {
     "today": {
       "label": "今日",
-      "range": "截至 2026-11-30 14:28（东京，济南 13:28），非全天锁定",
-      "note": "今日为截至 14:28 东京（济南 13:28）的迄今数，非全天锁定。单量是支付笔数，不是杯量。实际消费 = 后台营业总额（不含充值）。",
+      "range": "截至 2026-11-30 19:29（东京，济南 18:29），非全天锁定",
+      "note": "今日为截至 19:29 东京（济南 18:29）的迄今数，非全天锁定。单量是支付笔数，不是杯量。实际消费 = 后台营业总额（不含充值）。",
       "cbd": {
-        "gmv": 90.0,
-        "rev": 82.8,
-        "disc": 7.2,
-        "pay": 82.8,
+        "gmv": 349.0,
+        "rev": 306.84,
+        "disc": 37.2,
+        "pay": 311.8,
         "refund": 0,
-        "orders": 3,
-        "pay_cash": 82.8,
+        "orders": 8,
+        "pay_cash": 273.8,
         "pay_balance": {
-          "amount": 0,
+          "amount": 38.0,
           "principal": null,
-          "bonus": 0
+          "bonus": 4.96
         },
         "topup": {
-          "count": 0,
-          "principal": 0,
-          "bonus": 0
+          "count": 1,
+          "principal": 200,
+          "bonus": 30
         },
-        "cash_in": 82.8
+        "cash_in": 473.8
       },
       "cac": {
-        "gmv": 238.0,
-        "rev": 238.0,
-        "disc": 0,
-        "pay": 238,
+        "gmv": 605.0,
+        "rev": 585.6,
+        "disc": 2.9,
+        "pay": 602.1,
         "refund": 0,
-        "orders": 4,
-        "pay_cash": 238.0,
+        "orders": 11,
+        "pay_cash": 475.6,
         "pay_balance": {
-          "amount": 0,
+          "amount": 126.5,
           "principal": null,
-          "bonus": 0
+          "bonus": 16.5
         },
         "topup": {
-          "count": 0,
-          "principal": 0,
-          "bonus": 0
+          "count": 1,
+          "principal": 200,
+          "bonus": 30
         },
-        "cash_in": 238.0
+        "cash_in": 675.6
       },
       "all": {
-        "gmv": 328.0,
-        "rev": 320.8,
-        "disc": 7.2,
-        "pay": 320.8,
+        "gmv": 954.0,
+        "rev": 892.44,
+        "disc": 40.1,
+        "pay": 913.9,
         "refund": 0,
-        "orders": 7,
-        "pay_cash": 320.8,
+        "orders": 19,
+        "pay_cash": 749.4,
         "pay_balance": {
-          "amount": 0,
+          "amount": 164.5,
           "principal": null,
-          "bonus": 0
+          "bonus": 21.46
         },
         "topup": {
-          "count": 0,
-          "principal": 0,
-          "bonus": 0
+          "count": 2,
+          "principal": 400,
+          "bonus": 60
         },
-        "cash_in": 320.8
+        "cash_in": 1149.4
       }
     },
     "week": {
@@ -110,153 +110,153 @@
       "range": "11-30 至 11-30（周一迄今）",
       "note": "本周 11-30 至 11-30，小程序后台·营业汇总按日期合计。充值按储值汇总日行相加。今日是周一，本周范围即今日，已单独搜索，数字与今日相同。",
       "cbd": {
-        "gmv": 90.0,
-        "rev": 82.8,
-        "disc": 7.2,
-        "pay": 82.8,
+        "gmv": 349.0,
+        "rev": 306.84,
+        "disc": 37.2,
+        "pay": 311.8,
         "refund": 0,
-        "orders": 3,
-        "pay_cash": 82.8,
+        "orders": 8,
+        "pay_cash": 273.8,
         "pay_balance": {
-          "amount": 0,
+          "amount": 38.0,
           "principal": null,
-          "bonus": 0
+          "bonus": 4.96
         },
         "topup": {
-          "count": 0,
-          "principal": 0,
-          "bonus": 0
+          "count": 1,
+          "principal": 200,
+          "bonus": 30
         },
-        "cash_in": 82.8
+        "cash_in": 473.8
       },
       "cac": {
-        "gmv": 238.0,
-        "rev": 238.0,
-        "disc": 0,
-        "pay": 238,
+        "gmv": 605.0,
+        "rev": 585.6,
+        "disc": 2.9,
+        "pay": 602.1,
         "refund": 0,
-        "orders": 4,
-        "pay_cash": 238.0,
+        "orders": 11,
+        "pay_cash": 475.6,
         "pay_balance": {
-          "amount": 0,
+          "amount": 126.5,
           "principal": null,
-          "bonus": 0
+          "bonus": 16.5
         },
         "topup": {
-          "count": 0,
-          "principal": 0,
-          "bonus": 0
+          "count": 1,
+          "principal": 200,
+          "bonus": 30
         },
-        "cash_in": 238.0
+        "cash_in": 675.6
       },
       "all": {
-        "gmv": 328.0,
-        "rev": 320.8,
-        "disc": 7.2,
-        "pay": 320.8,
+        "gmv": 954.0,
+        "rev": 892.44,
+        "disc": 40.1,
+        "pay": 913.9,
         "refund": 0,
-        "orders": 7,
-        "pay_cash": 320.8,
+        "orders": 19,
+        "pay_cash": 749.4,
         "pay_balance": {
-          "amount": 0,
+          "amount": 164.5,
           "principal": null,
-          "bonus": 0
+          "bonus": 21.46
         },
         "topup": {
-          "count": 0,
-          "principal": 0,
-          "bonus": 0
+          "count": 2,
+          "principal": 400,
+          "bonus": 60
         },
-        "cash_in": 320.8
+        "cash_in": 1149.4
       }
     },
     "month": {
       "label": "本月迄今",
-      "range": "2026-11-01 至 2026-11-30 14:28（东京）",
+      "range": "2026-11-01 至 2026-11-30 19:29（东京）",
       "note": "11 月迄今，小程序后台·营业汇总 + 储值汇总。单量是支付笔数，不是杯量。",
       "cbd": {
-        "gmv": 10490.6,
-        "rev": 9504.54,
-        "disc": 528.7,
-        "pay": 10130.9,
+        "gmv": 10749.6,
+        "rev": 9728.58,
+        "disc": 558.7,
+        "pay": 10359.9,
         "refund": 169,
-        "orders": 221,
+        "orders": 226,
         "pay_cash": null,
         "pay_balance": {
-          "amount": 3860.35,
+          "amount": 3898.35,
           "principal": null,
           "bonus": null
         },
         "topup": {
-          "count": 10,
-          "principal": 2600,
-          "bonus": 416
+          "count": 11,
+          "principal": 2800,
+          "bonus": 446
         },
         "cash_in": null
       },
       "cac": {
-        "gmv": 21041.0,
-        "rev": 20397.33,
-        "disc": 93.51,
-        "pay": 21159.49,
+        "gmv": 21408.0,
+        "rev": 20744.93,
+        "disc": 96.41,
+        "pay": 21523.59,
         "refund": 212,
-        "orders": 458,
+        "orders": 465,
         "pay_cash": null,
         "pay_balance": {
-          "amount": 3612.29,
+          "amount": 3738.79,
           "principal": null,
           "bonus": null
         },
         "topup": {
-          "count": 12,
-          "principal": 2700,
-          "bonus": 418
+          "count": 13,
+          "principal": 2900,
+          "bonus": 448
         },
         "cash_in": null
       },
       "all": {
-        "gmv": 31531.6,
-        "rev": 29901.87,
-        "disc": 622.21,
-        "pay": 31290.39,
+        "gmv": 32157.6,
+        "rev": 30473.51,
+        "disc": 655.11,
+        "pay": 31883.49,
         "refund": 381,
-        "orders": 679,
-        "pay_cash": 23436.75,
+        "orders": 691,
+        "pay_cash": 23865.35,
         "pay_balance": {
-          "amount": 7472.64,
+          "amount": 7637.14,
           "principal": null,
-          "bonus": 1007.52
+          "bonus": 1028.98
         },
         "topup": {
-          "count": 22,
-          "principal": 5300,
-          "bonus": 834
+          "count": 24,
+          "principal": 5700,
+          "bonus": 894
         },
-        "cash_in": 28736.75
+        "cash_in": 29565.35
       }
     }
   },
   "days": [
     {
       "date": "11-30",
-      "cbd_orders": 3,
-      "cbd_gmv": 90.0,
-      "cac_orders": 4,
-      "cac_gmv": 238.0
+      "cbd_orders": 8,
+      "cbd_gmv": 349.0,
+      "cac_orders": 11,
+      "cac_gmv": 605.0
     }
   ],
-  "days_note": "本周 11-30 至 11-30 日度。来源：小程序后台·营业汇总。分店日营收未提供。11-30 为截至 14:28 东京的迄今数。",
+  "days_note": "本周 11-30 至 11-30 日度。来源：小程序后台·营业汇总。分店日营收未提供。11-30 为截至 19:29 东京的迄今数。",
   "payment": {
     "period": "month",
     "store": "all",
-    "wechat": 23310.5,
+    "wechat": 23739.1,
     "alipay": 110,
-    "balance": 7472.64,
-    "pay_total": 30909.39,
+    "balance": 7637.14,
+    "pay_total": 31502.49,
     "refund": 381,
-    "methods_sum": 30893.14,
+    "methods_sum": 31486.24,
     "gap": 16.25,
-    "note": "11 月迄今双店合计（截至 11-30 14:28 东京），支付构成表净额（微信为收入 ¥23,577.50 减退款 ¥267）。与三种方式之和差 ¥16.25 为现金。余额为会员余额付款，是实际消费的一种付款方式；充值另见储值汇总，不在此处。",
+    "note": "11 月迄今双店合计（截至 11-30 19:29 东京），支付构成表净额（微信为收入 ¥24,006.10 减退款 ¥267）。与三种方式之和差 ¥16.25 为现金。余额为会员余额付款，是实际消费的一种付款方式；充值另见储值汇总，不在此处。",
     "cash": 16.25
   },
   "home_today_cbd": {
@@ -486,10 +486,10 @@
     "breakeven_formula": "保本营业额 = 月固定成本 ÷ 毛利率"
   },
   "alerts": [
-    "今日小程序数字截至东京 14:28（济南 13:28），非全天锁定",
-    "今日无充值",
-    "11 月迄今实际消费 ¥31,531.60；充值另计 22 笔本金 ¥5,300（赠 ¥834）",
-    "余额付占 11 月迄今实付净额 24.2%，余额赠金 ¥1,007.52",
+    "今日小程序数字截至东京 19:29（济南 18:29），非全天锁定",
+    "今日充值单列：CBD 1 笔本金 ¥200（赠 ¥30），在公园 1 笔本金 ¥200（赠 ¥30），不计入营业额",
+    "11 月迄今实际消费 ¥32,157.60；充值另计 24 笔本金 ¥5,700（赠 ¥894）",
+    "余额付占 11 月迄今实付净额 24.2%，余额赠金 ¥1,028.98",
     "固定成本已录入：双店月固定 ¥26,666.67（租金已确认；工资 ¥12,000 为双店合计，含社保）",
     "毛利率待接入，保本额需填写毛利率后计算，不估算",
     "淘宝闪购外卖、团购、杯量、单杯成本、渠道拆分待接入"
@@ -501,7 +501,7 @@
     "复购与好评",
     "榜单/店铺分"
   ],
-  "flywheel_note": "余额付已占实付净额约 24%，11 月迄今另有 22 笔充值（本金 ¥5,300），是复购端的已见信号；毛利仍待成本接入后再判断能否支撑投流。CBD 环境榜、在公园口味榜已见于点评。",
+  "flywheel_note": "余额付已占实付净额约 24%，11 月迄今另有 24 笔充值（本金 ¥5,700），是复购端的已见信号；毛利仍待成本接入后再判断能否支撑投流。CBD 环境榜、在公园口味榜已见于点评。",
   "footer": "视觉：八边形标志 + 焕新后品牌红 #C1272D。品牌字标为「請請咖啡 CINCIN COFFEE」，口号「您请来 请您来」。店铺对应：CinCin CBD = 点评 CBD店；CinCin在公园 = 点评 CAC艺术社区店。济南比东京慢 1 小时。数字只写已核对的来源，缺的标「待接入」，不补 0。",
   "lifeline": {
     "is_estimate": true,
@@ -663,7 +663,21 @@
       "principal": 200,
       "bonus": 30,
       "count": 1
+    },
+    {
+      "date": "11-30",
+      "store": "cac",
+      "principal": 200,
+      "bonus": 30,
+      "count": 1
+    },
+    {
+      "date": "11-30",
+      "store": "cbd",
+      "principal": 200,
+      "bonus": 30,
+      "count": 1
     }
   ],
-  "topup_days_note": "来源：小程序后台·数据›储值汇总，2026-11-30 14:28 东京读取。只列有充值的日子，未列日期 = 储值汇总无该日记录。今日两店均无充值。"
+  "topup_days_note": "来源：小程序后台·数据›储值汇总，2026-11-30 19:29 东京读取。只列有充值的日子，未列日期 = 储值汇总无该日记录。"
 }
